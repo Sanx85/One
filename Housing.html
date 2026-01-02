@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Housing Society Solar Solutions | OneEnterprise</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="./tailwind_config.js"></script>
+    <link rel="stylesheet" href="./Assests/css/styles.css">
+</head>
+<body class="bg-white font-['Inter']">
+
+    <header class="fixed top-0 left-0 w-full z-[100] bg-white/95 backdrop-blur-sm shadow-sm transition-all" id="topNav">
+        <div class="container mx-auto px-[10%] py-4 flex justify-between items-center">
+            <div class="h-10">
+                <a href="index.html">
+                    <img src="./Assests/Images/OneEnterprises-removebg-preview.png" alt="OneEnterprise Logo" class="h-full">
+                </a>
+            </div>
+            <nav class="hidden md:flex items-center space-x-10 text-sm font-bold text-slate-700">
+                <a href="index.html" class="hover:text-primary transition">HOME</a>
+                <a href="commerical.html" class="hover:text-primary transition">COMMERCIAL</a>
+                <a href="housing.html" class="text-primary border-b-2 border-primary">SOCIETIES</a>
+                <a href="#contact-us" class="bg-primary text-white px-6 py-2.5 rounded-full hover:bg-secondary transition shadow-lg shadow-primary/20">
+                    GET A QUOTE
+                </a>
+            </nav>
+            <button id="menuBtn" class="md:hidden text-2xl text-secondary"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <div id="mobileMenu" class="fixed inset-y-0 right-0 w-64 bg-secondary text-white transform translate-x-full shadow-2xl md:hidden z-[200]">
+        <div class="p-6">
+            <button id="closeMenu" class="text-2xl mb-8"><i class="fas fa-times"></i></button>
+            <nav class="flex flex-col space-y-6 font-bold">
+                <a href="index.html">HOME</a>
+                <a href="commerical.html">COMMERCIAL</a>
+                <a href="housing.html" class="text-primary">SOCIETIES</a>
+                <a href="#contact-us" class="bg-primary text-white px-6 py-2 rounded-md text-center">GET A QUOTE</a>
+            </nav>
+        </div>
+    </div>
+
+    <section id="contact-us" class="relative pt-32 pb-24 bg-secondary text-white overflow-hidden min-h-screen lg:min-h-[700px] flex items-center">
+        <div class="container mx-auto px-[10%] relative z-20">
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+                
+                <div class="w-full lg:w-1/2 flex flex-col space-y-8 animate-on-scroll">
+                    <div class="space-y-4">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                            Slash Your Society's Electricity Bills by <span class="text-primary">90% with OneEnterprise!</span>
+                        </h1>
+                        <p class="text-xl opacity-80">
+                            Switch to rooftop solar and enjoy unbeatable savings with India's most trusted experts.
+                        </p>
+                    </div>
+                    
+                    <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white/10 bg-slate-800 aspect-video">
+                        <img src="./Assests/Images/GreenMart SuperMarket.png" 
+                             alt="Housing Society Solar" 
+                             class="w-full h-full object-cover block"
+                             onerror="this.src='https://placehold.co/600x400/0a1442/white?text=Housing+Society+Solar'">
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-1/2 max-w-xl animate-on-scroll">
+                    <div class="bg-white p-8 md:p-10 rounded-3xl text-gray-800 shadow-2xl">
+                        <form class="space-y-4">
+                            <div class="space-y-1">
+                                <label class="block text-xs font-bold text-gray-400">Full Name *</label>
+                                <input type="text" required class="w-full border-b border-gray-200 p-2 outline-none focus:border-primary transition">
+                            </div>
+                            <div class="space-y-1">
+                                <label class="block text-xs font-bold text-gray-400">Name of Housing Society *</label>
+                                <input type="text" required class="w-full border-b border-gray-200 p-2 outline-none focus:border-primary transition">
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="space-y-1">
+                                    <label class="block text-xs font-bold text-gray-400">Pin code *</label>
+                                    <input type="text" required class="w-full border-b border-gray-200 p-2 outline-none focus:border-primary transition">
+                                </div>
+                                <div class="space-y-1">
+                                    <label class="block text-xs font-bold text-gray-400">WhatsApp number *</label>
+                                    <input type="tel" required class="w-full border-b border-gray-200 p-2 outline-none focus:border-primary transition">
+                                </div>
+                            </div>
+                            <div class="space-y-1">
+                                <label class="block text-xs font-bold text-gray-400">Monthly Electricity Bill *</label>
+                                <select class="w-full border-b border-gray-200 p-2 bg-transparent outline-none focus:border-primary">
+                                    <option>0 - 50,000</option>
+                                    <option>50,000 - 1,00,000</option>
+                                    <option>Above 1,00,000</option>
+                                </select>
+                            </div>
+                            <div class="space-y-2">
+                                <label class="block text-xs font-bold text-gray-400">Designation in Housing Society? *</label>
+                                <div class="flex flex-wrap gap-2">
+                                    <button type="button" class="designation-btn border border-gray-200 px-3 py-1.5 text-[10px] rounded-md hover:border-primary hover:text-primary transition">Resident</button>
+                                    <button type="button" class="designation-btn border border-gray-200 px-3 py-1.5 text-[10px] rounded-md hover:border-primary hover:text-primary transition">Builder</button>
+                                    <button type="button" class="designation-btn border border-gray-200 px-3 py-1.5 text-[10px] rounded-md hover:border-primary hover:text-primary transition">Committee Member</button>
+                                </div>
+                            </div>
+                            <button class="w-full bg-primary hover:bg-secondary text-white py-4 rounded-xl font-bold text-lg transition shadow-xl shadow-primary/20">Submit Details</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-[10%] bg-white">
+        <div class="text-center mb-16 animate-on-scroll">
+            <h2 class="text-4xl font-bold text-gray-800 mb-4">Sneak-Peek Into Our Housing Societies</h2>
+            <p class="text-gray-500">200+ Housing societies across India have switched to solar with OneEnterprise.</p>
+        </div>
+        
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row gap-12 items-center bg-gray-50 rounded-[40px] p-8 md:p-12 animate-on-scroll">
+            <div class="flex-1">
+                <img src="./Assests/Images/monitoring.png" alt="OneEnterprise Case Study" class="rounded-[30px] w-full shadow-lg">
+            </div>
+            <div class="flex-1 space-y-8">
+                <div>
+                    <h3 class="text-3xl font-bold text-gray-800 mb-4">Godrej Infinity Society</h3>
+                    <p class="text-gray-600">Our largest CHS installation in Pune, featuring a 400 kW solar system powering all common areas.</p>
+                </div>
+                <div class="grid grid-cols-2 gap-y-8">
+                    <div>
+                        <p class="font-bold text-xl text-primary">May 2023</p>
+                        <p class="text-xs text-gray-400 uppercase">Commissioned</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-xl text-primary">₹64.8L+</p>
+                        <p class="text-xs text-gray-400 uppercase">Lifetime Savings</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-xl text-primary">1 Year</p>
+                        <p class="text-xs text-gray-400 uppercase">Break Even</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-xl text-primary">₹60 Lakhs</p>
+                        <p class="text-xs text-gray-400 uppercase">Subsidy Received</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-[10%] bg-gray-50 text-center">
+        <h2 class="text-4xl font-bold mb-6 animate-on-scroll">OneEnterprise Solar, Guaranteed Savings</h2>
+        <div class="max-w-4xl mx-auto space-y-6 mb-16 animate-on-scroll">
+            <p class="text-gray-600 leading-relaxed">
+                Our WindPro Mount™ structures withstand wind speeds up to 170 kmph. If your system doesn't generate the promised units, we compensate you for the shortfall.
+            </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-6xl mx-auto">
+            <div class="space-y-4 animate-on-scroll">
+                <div class="text-primary text-4xl"><i class="fas fa-hand-holding-usd"></i></div>
+                <h4 class="font-bold text-lg">Government Subsidy</h4>
+                <p class="text-xs text-gray-400">Avail ₹18,000 per kW subsidy (up to ₹90 lakhs) under central schemes.</p>
+            </div>
+            <div class="space-y-4 animate-on-scroll">
+                <div class="text-primary text-4xl"><i class="fas fa-piggy-bank"></i></div>
+                <h4 class="font-bold text-lg">Tailored Financing</h4>
+                <p class="text-xs text-gray-400">Choose from OPEX, CAPEX, or our Zero Investment plan for easy adoption.</p>
+            </div>
+            <div class="space-y-4 animate-on-scroll">
+                <div class="text-primary text-4xl"><i class="fas fa-history"></i></div>
+                <h4 class="font-bold text-lg">Rapid ROI</h4>
+                <p class="text-xs text-gray-400">The typical break even period is between 1 to 4 years based on local tariffs.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-[10%] text-black">
+        <div class="container mx-auto flex flex-col lg:flex-row items-center gap-16">
+            <div class="flex-1 space-y-8 animate-on-scroll">
+                <h2 class="text-5xl font-bold leading-tight text-secondary">A Guide To Going Solar</h2>
+                <p class="text-lg opacity-90">Everything you need to know before installing a rooftop solar system in your society.</p>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3"><i class="fas fa-check-circle"></i> Projected savings calculator</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-check-circle"></i> Choosing the right panel technology</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-check-circle"></i> Navigating net-metering laws</li>
+                </ul>
+                <button class="bg-primary text-white px-10 py-4 rounded-full font-bold shadow-xl hover:scale-105 transition">
+                    Download Guide for Free
+                </button>
+            </div>
+            <div class="flex-1 animate-on-scroll">
+                <img src="./Assests/Images/Custom System Design.png" alt="Solar Guide" class="w-full">
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-secondary text-white pt-20 pb-10 px-[10%]">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <div class="space-y-6">
+                <img src="./Assests/Images/OneEnterprises-removebg-preview.png" class="h-10 brightness-0 invert">
+                <p class="text-gray-400 text-sm leading-relaxed">India's trusted solar partner. Empowering housing societies with sustainable energy since 2014.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold font-['Montserrat'] mb-8 relative after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-10 after:h-1 after:bg-primary">Solar Solutions</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="index.html" class="hover:text-primary transition">Residential Rooftop</a></li>
+                    <li><a href="housing.html" class="hover:text-primary transition">Housing Societies</a></li>
+                    <li><a href="commerical.html" class="hover:text-primary transition">Commercial Solar</a></li>
+                    <li><a href="#" class="hover:text-primary transition">Maintenance</a></li>
+                </ul>
+            </div>
+            <div>
+                 <h4 class="text-lg font-bold font-['Montserrat'] mb-8 relative after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-10 after:h-1 after:bg-primary">Quick Links</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-primary transition">About Us</a></li>
+                    <li><a href="#" class="hover:text-primary transition">In the News</a></li>
+                    <li><a href="#" class="hover:text-primary transition">Careers</a></li>
+                    <li><a href="#" class="hover:text-primary transition">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                 <h4 class="text-lg font-bold font-['Montserrat'] mb-8 relative after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-10 after:h-1 after:bg-primary">Contact Us</h4>
+                <div class="space-y-4 text-sm text-gray-400">
+                    <p class="flex items-center"><i class="fas fa-phone-alt text-primary mr-3"></i> +91 799 701 8444</p>
+                    <p class="flex items-center"><i class="fas fa-envelope text-primary mr-3"></i> oneenterprises25@gmail.com</p>
+                    <p class="flex items-start"><i class="fas fa-map-marker-alt text-primary mr-3 mt-1"></i>Flat No. 6, Pandariipuram 4th line, Lakshmipuram, Guntur, A.P.</p>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-white/10 pt-10 text-center text-gray-500 text-[10px]">
+            <p>© 2026 OneEnterprise Solar Solutions. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./Assests/js/javascript.js"></script>
+</body>
+</html>

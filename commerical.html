@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Solar Solutions | OneEnterprise</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="./tailwind_config.js"></script>
+    <link rel="stylesheet" href="./Assests/css/styles.css">
+</head>
+
+<body class="bg-white font-['Inter']">
+
+    <header class="fixed top-0 left-0 w-full z-[100] bg-white/95 backdrop-blur-sm shadow-sm transition-all" id="topNav">
+        <div class="container mx-auto px-[10%] py-4 flex justify-between items-center">
+            <div class="h-10">
+                <a href="index.html">
+                    <img src="./Assests/Images/OneEnterprises-removebg-preview.png" alt="Logo" class="h-full">
+                </a>
+            </div>
+            <nav class="hidden md:flex items-center space-x-10 text-sm font-bold text-slate-700">
+                <a href="index.html" class="hover:text-primary transition">HOME</a>
+                <a href="commerical.html" class="text-primary border-b-2 border-primary">COMMERCIAL</a>
+                <a href="housing.html" class="hover:text-primary transition">HOUSING</a>
+                <a href="#contact-us" class="bg-primary text-white px-6 py-2.5 rounded-full hover:bg-secondary hover:shadow-lg transition">GET A QUOTE</a>
+            </nav>
+            <button id="menuBtn" class="md:hidden text-2xl text-secondary"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <div id="mobileMenu" class="fixed inset-y-0 right-0 w-64 bg-secondary text-white transform translate-x-full shadow-2xl md:hidden z-[200]">
+        <div class="p-6">
+            <button id="closeMenu" class="text-2xl mb-8"><i class="fas fa-times"></i></button>
+            <nav class="flex flex-col space-y-6 font-bold">
+                <a href="index.html">HOME</a>
+                <a href="commerical.html" class="text-primary">COMMERCIAL</a>
+                <a href="housing.html">HOUSING</a>
+                <a href="#contact-us" class="bg-primary text-white px-6 py-2 rounded-md text-center">GET A QUOTE</a>
+            </nav>
+        </div>
+    </div>
+
+    <section class="relative h-[650px] flex items-center overflow-hidden pt-20">
+        <div class="absolute inset-0 z-0" id="hero-slider">
+            <div class="slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-100" style="background-image: url('https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?q=80&w=2000');">
+                <div class="absolute inset-0 bg-black/40"></div>
+            </div>
+        </div>
+
+        <div class="container mx-auto px-[10%] relative z-10 text-white">
+            <h1 class="text-5xl md:text-6xl font-['Montserrat'] font-bold mb-4 leading-tight">Your roof, your solar,<br>our responsibility</h1>
+            <p class="text-xl mb-8 opacity-90 max-w-xl">End to end service. No middlemen. We handle everything from design to 5-year maintenance.</p>
+            <button class="bg-primary text-white px-10 py-4 rounded-full font-bold transition-all hover:scale-105 hover:bg-secondary shadow-lg shadow-primary/20">Get a quote</button>
+        </div>
+    </section>
+
+    <section class="py-24 px-[10%] bg-gray-50">
+        <div class="max-w-7xl mx-auto text-center mb-16 animate-on-scroll">
+            <h2 class="text-3xl md:text-4xl font-['Montserrat'] font-bold text-gray-800">
+                Hassle-free, professional and friendly installation experience
+            </h2>
+            <p class="text-xl text-gray-500 mt-4">— we are committed to making your solar journey easy</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-6xl mx-auto">
+            <div class="relative group overflow-hidden rounded-3xl shadow-xl animate-on-scroll">
+                <img src="./Assests/Images/Custom System Design.png" alt="Best Price" class="w-full h-[450px] object-cover group-hover:scale-105 transition duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent flex flex-col justify-end p-8 text-white">
+                    <h3 class="text-2xl font-bold mb-3">Best price challenge</h3>
+                    <p class="text-sm opacity-90 leading-relaxed">
+                        We create premium solar systems using top-quality components, all at competitive prices.
+                    </p>
+                </div>
+            </div>
+
+            <div class="relative group overflow-hidden rounded-3xl shadow-xl animate-on-scroll">
+                <img src="./Assests/Images/Custom System Design.png" alt="Precision Design" class="w-full h-[450px] object-cover group-hover:scale-105 transition duration-700 scale-x-[-1]">
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent flex flex-col justify-end p-8 text-white">
+                    <h3 class="text-2xl font-bold mb-3">Great solar starts with precision designs</h3>
+                    <p class="text-sm opacity-90 leading-relaxed">
+                        We conduct shadow analysis to come up with precise 3D designs for your rooftop solar.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact-us" class="py-24 bg-secondary text-white">
+        <div class="container mx-auto px-[10%] flex flex-col lg:flex-row gap-16">
+            <div class="flex-1 self-center animate-on-scroll">
+                <h2 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                    Submit a <span class="text-primary">solar project enquiry</span>
+                </h2>
+                <p class="text-xl opacity-70">Our solar experts will guide you in your solar journey.</p>
+            </div>
+            <div class="flex-1 w-full max-w-xl mx-auto animate-on-scroll">
+                <div class="bg-white p-10 rounded-3xl text-gray-800 shadow-2xl">
+                    <form class="space-y-6">
+                        <div class="space-y-1">
+                            <label class="block text-sm font-bold">Name *</label>
+                            <input type="text" required class="w-full border-b-2 border-gray-100 p-2 outline-none focus:border-primary transition">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="block text-sm font-bold">Company Name *</label>
+                            <input type="text" required class="w-full border-b-2 border-gray-100 p-2 outline-none focus:border-primary transition">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="block text-sm font-bold">WhatsApp number *</label>
+                            <input type="tel" required class="w-full border-b-2 border-gray-100 p-2 outline-none focus:border-primary transition">
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="space-y-1">
+                                <label class="block text-sm font-bold">City *</label>
+                                <input type="text" required class="w-full border-b-2 border-gray-100 p-2 outline-none focus:border-primary transition">
+                            </div>
+                            <div class="space-y-1">
+                                <label class="block text-sm font-bold">Company Pin code</label>
+                                <input type="text" class="w-full border-b-2 border-gray-100 p-2 outline-none focus:border-primary transition">
+                            </div>
+                        </div>
+                        <div class="space-y-1">
+                            <label class="block text-sm font-bold">Average Monthly Bill *</label>
+                            <input type="text" required class="w-full border-b-2 border-gray-100 p-2 outline-none focus:border-primary transition">
+                        </div>
+                        <div class="flex items-center space-x-2 text-[11px] text-gray-400 py-2">
+                            <input type="checkbox" checked class="accent-primary">
+                            <span>I agree to OneEnterprise's terms & privacy policy</span>
+                        </div>
+                        <button type="submit" class="w-full bg-primary hover:bg-secondary text-white py-4 rounded-xl font-bold text-lg shadow-xl shadow-primary/30 transition-all">
+                            Submit
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-[10%] bg-white">
+        <h2 class="text-3xl md:text-5xl font-bold text-center mb-16 animate-on-scroll">Exceptional quality. End-to-end service. Delighted customers</h2>
+        <div class="max-w-5xl mx-auto space-y-8 animate-on-scroll">
+            <div class="flex flex-col md:flex-row bg-secondary rounded-3xl overflow-hidden shadow-2xl">
+                <div class="md:w-2/5">
+                    <img src="./Assests/Images/EcoSchool Initiative.png" alt="Client Project" class="w-full h-full object-cover">
+                </div>
+                <div class="md:w-3/5 p-12 text-white flex flex-col justify-center">
+                    <p class="text-lg italic mb-6">
+                        "Solar team was very professional. 2MW Solar Project was completed within 3 months time without escalations."
+                    </p>
+                    <div>
+                        <p class="font-bold text-primary">C K Tharad</p>
+                        <p class="text-sm opacity-60">Senior VP, LNJ Bhilwara Group</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-secondary text-white pt-20 pb-10 px-[10%]">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <div class="space-y-6">
+                <img src="./Assests/Images/OneEnterprises-removebg-preview.png" class="h-10 brightness-0 invert">
+                <p class="text-gray-400 text-sm leading-relaxed">India's most trusted solar experts. Empowering businesses and homes with sustainable energy solutions since 2014.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold font-['Montserrat'] mb-8 relative after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-10 after:h-1 after:bg-primary">Solar Solutions</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="index.html" class="hover:text-primary transition">Residential Rooftop</a></li>
+                    <li><a href="housing.html" class="hover:text-primary transition">Housing Societies</a></li>
+                    <li><a href="commerical.html" class="hover:text-primary transition">Commercial Solar</a></li>
+                    <li><a href="#" class="hover:text-primary transition">Maintenance</a></li>
+                </ul>
+            </div>
+            <div>
+                 <h4 class="text-lg font-bold font-['Montserrat'] mb-8 relative after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-10 after:h-1 after:bg-primary">Quick Links</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-primary transition">About Us</a></li>
+                    <li><a href="#" class="hover:text-primary transition">In the News</a></li>
+                    <li><a href="#" class="hover:text-primary transition">Careers</a></li>
+                    <li><a href="#" class="hover:text-primary transition">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                 <h4 class="text-lg font-bold font-['Montserrat'] mb-8 relative after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-10 after:h-1 after:bg-primary">Contact Us</h4>
+                <div class="space-y-4 text-sm text-gray-400">
+                    <p class="flex items-center"><i class="fas fa-phone-alt text-primary mr-3"></i> +91 799 701 8444</p>
+                    <p class="flex items-center"><i class="fas fa-envelope text-primary mr-3"></i> oneenterprises25@gmail.com</p>
+                    <p class="flex items-start"><i class="fas fa-map-marker-alt text-primary mr-3 mt-1"></i>Door No. 28-2-7, Flat No. 6, Saravana Bavan Apartment Pandariipuram 4th line, Guntur, A.P.</p>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-white/10 pt-10 text-center text-gray-500 text-[10px]">
+            <p>© 2026 OneEnterprise Solar Solutions. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./Assests/js/javascript.js"></script>
+</body>
+
+</html>
